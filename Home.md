@@ -1,1 +1,1 @@
-Welcome to the WP-2020_Project1 wiki!
+This project is book review website. Users will be able to register for this website and then log in using their username and password. Once they log in, they will be able to search for books, leave reviews for individual books, and see the reviews made by other people. 
